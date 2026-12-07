@@ -533,6 +533,6 @@ For questions or issues:
 
 ---
 
-**Last Updated:** June 2024
+**Last Updated:** June 2026
 
 For the latest information, check individual component READMEs and the main repository.
